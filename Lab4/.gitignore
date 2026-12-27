@@ -1,0 +1,15 @@
+# Dart generated files
+.dart_tool/
+
+# Compiled applications
+build/
+
+# Generated documentation
+doc/api/
+
+# Generated large test file
+data/large_requests.txt
+
+# Environment files
+.env
+.env.*
